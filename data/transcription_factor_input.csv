@@ -163,15 +163,15 @@ id_cp_interaction,partner_receptor,partner_TF,protein_name_receptor,protein_name
 ,Q07869,Q07869,,PPARA_HUMAN,PPARA,PPARA,1,selfAssos,LGarciaAlonso,,IIB1_steroid_receptor
 ,Q03181,Q03181,,PPARD_HUMAN,PPARD,PPARD,1,selfAssos,LGarciaAlonso,,IIB1_steroid_receptor
 ,P37231,P37231,,PPARG_HUMAN,PPARG,PPARG,1,selfAssos,LGarciaAlonso,,IIB1_steroid_receptor
-,PTCH_BOC_transmembrane_receptor ,P08151,,GLI1_HUMAN,PTCH_BOC_transmembrane_receptor ,GLI1,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_BOC_transmembrane_receptor ,P10070,,GLI2_HUMAN,PTCH_BOC_transmembrane_receptor ,GLI2,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_BOC_transmembrane_receptor ,P10071,,GLI3_HUMAN,PTCH_BOC_transmembrane_receptor ,GLI3,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_CDON_transmembrane_receptor ,P08151,,GLI1_HUMAN,PTCH_CDON_transmembrane_receptor ,GLI1,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_CDON_transmembrane_receptor ,P10070,,GLI2_HUMAN,PTCH_CDON_transmembrane_receptor ,GLI2,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_CDON_transmembrane_receptor ,P10071,,GLI3_HUMAN,PTCH_CDON_transmembrane_receptor ,GLI3,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_GAS1_transmembrane_receptor ,P08151,,GLI1_HUMAN,PTCH_GAS1_transmembrane_receptor ,GLI1,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_GAS1_transmembrane_receptor ,P10070,,GLI2_HUMAN,PTCH_GAS1_transmembrane_receptor ,GLI2,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
-,PTCH_GAS1_transmembrane_receptor ,P10071,,GLI3_HUMAN,PTCH_GAS1_transmembrane_receptor ,GLI3,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_BOC_transmembrane_receptor ,P08151,,GLI1_HUMAN,PTCH_BOC_transmembrane_receptor,GLI1,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_BOC_transmembrane_receptor ,P10070,,GLI2_HUMAN,PTCH_BOC_transmembrane_receptor,GLI2,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_BOC_transmembrane_receptor ,P10071,,GLI3_HUMAN,PTCH_BOC_transmembrane_receptor,GLI3,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_CDON_transmembrane_receptor ,P08151,,GLI1_HUMAN,PTCH_CDON_transmembrane_receptor,GLI1,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_CDON_transmembrane_receptor ,P10070,,GLI2_HUMAN,PTCH_CDON_transmembrane_receptor,GLI2,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_CDON_transmembrane_receptor ,P10071,,GLI3_HUMAN,PTCH_CDON_transmembrane_receptor,GLI3,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_GAS1_transmembrane_receptor ,P08151,,GLI1_HUMAN,PTCH_GAS1_transmembrane_receptor,GLI1,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_GAS1_transmembrane_receptor ,P10070,,GLI2_HUMAN,PTCH_GAS1_transmembrane_receptor,GLI2,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
+,PTCH_GAS1_transmembrane_receptor ,P10071,,GLI3_HUMAN,PTCH_GAS1_transmembrane_receptor,GLI3,1,reactome;Uniprot;NetPath,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
 ,P43115,P14921,PE2R3_HUMAN,ETS1_HUMAN,PTGER3,ETS1,1,PMID:12486127,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
 ,P43115,P19419,PE2R3_HUMAN,ELK1_HUMAN,PTGER3,ELK1,1,PMID:12486127,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
 ,Q03431,Q12948,PTH1R_HUMAN,FOXC1_HUMAN,PTH1R,FOXC1,1,PMID:32431614,LGarciaAlonso,,IIB3b_RL_signal_dependent_cytoplasmic
